@@ -12,7 +12,7 @@ CardSmith is a browser-based business card designer with a live preview and expo
 
 ## Privacy and storage
 
-CardSmith is a static SvelteKit application. Card fields are compiled in the browser and stored in that tab's `sessionStorage`; the project has no application server or database.
+CardSmith is a static SvelteKit application. Card fields are compiled in the browser and saved to that tab's `sessionStorage` when available. If storage is blocked or full, you can still edit, reset and export the card. Only changes that were saved can be restored after a reload.
 
 The Typst compiler downloads its standard fonts from jsDelivr when it starts. Those requests do not include card data.
 
